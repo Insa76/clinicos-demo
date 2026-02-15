@@ -22,7 +22,13 @@ export default function Home() {
     <div className="bg-white text-black min-h-screen">
       {/* NAVBAR */}
       <header className="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md z-50 border-b">
+      
         <div className="max-w-7xl mx-auto px-8 py-4 flex justify-between items-center">
+          <div className="demo-nav-inner">
+        <a href="http://127.0.0.1:5500/index.html#" className="back-btn">
+          ← Volver a Signos
+        </a>
+      </div>
           <h1 className="text-xl font-semibold tracking-tight text-blue-600">
             ClinicOS
           </h1>
@@ -91,46 +97,39 @@ export default function Home() {
       </section>
 
       {/* PROBLEM */}
-<section className="py-32 bg-gray-50">
-  <div className="max-w-6xl mx-auto px-8 text-center">
+      <section className="py-32 bg-gray-50">
+        <div className="max-w-6xl mx-auto px-8 text-center">
+          <h3 className="text-4xl font-semibold mb-20">{t.problemTitle}</h3>
 
-    <h3 className="text-4xl font-semibold mb-20">
-      {t.problemTitle}
-    </h3>
-
-    <div className="grid md:grid-cols-3 gap-8">
-
-      <FeatureCard icon={<AlertTriangle size={22} />} text={t.problem1} />
-      <FeatureCard icon={<Shield size={22} />} text={t.problem2} />
-      <FeatureCard icon={<Pill size={22} />} text={t.problem3} />
-      <FeatureCard icon={<Warehouse size={22} />} text={t.problem4} />
-      <FeatureCard icon={<Brain size={22} />} text={t.problem5} />
-
-    </div>
-  </div>
-</section>
+          <div className="grid md:grid-cols-3 gap-8">
+            <FeatureCard icon={<AlertTriangle size={22} />} text={t.problem1} />
+            <FeatureCard icon={<Shield size={22} />} text={t.problem2} />
+            <FeatureCard icon={<Pill size={22} />} text={t.problem3} />
+            <FeatureCard icon={<Warehouse size={22} />} text={t.problem4} />
+            <FeatureCard icon={<Brain size={22} />} text={t.problem5} />
+          </div>
+        </div>
+      </section>
 
       {/* SOLUTION */}
-<section className="py-32">
-  <div className="max-w-6xl mx-auto px-8 text-center">
+      <section className="py-32">
+        <div className="max-w-6xl mx-auto px-8 text-center">
+          <h3 className="text-4xl font-semibold mb-20">{t.solutionTitle}</h3>
 
-    <h3 className="text-4xl font-semibold mb-20">
-      {t.solutionTitle}
-    </h3>
-
-    <div className="grid md:grid-cols-3 gap-8">
-
-      <FeatureCard icon={<ScanLine size={22} />} text={t.solution1} />
-      <FeatureCard icon={<Shield size={22} />} text={t.solution2} />
-      <FeatureCard icon={<BedDouble size={22} />} text={t.solution3} />
-      <FeatureCard icon={<Warehouse size={22} />} text={t.solution4} />
-      <FeatureCard icon={<Activity size={22} />} text={t.solution5} />
-      <FeatureCard icon={<AlertTriangle size={22} />} text={t.solution6} />
-      <FeatureCard icon={<Brain size={22} />} text={t.solution7} />
-
-    </div>
-  </div>
-</section>
+          <div className="grid md:grid-cols-3 gap-8">
+            <FeatureCard icon={<ScanLine size={22} />} text={t.solution1} />
+            <FeatureCard icon={<Shield size={22} />} text={t.solution2} />
+            <FeatureCard icon={<BedDouble size={22} />} text={t.solution3} />
+            <FeatureCard icon={<Warehouse size={22} />} text={t.solution4} />
+            <FeatureCard icon={<Activity size={22} />} text={t.solution5} />
+            <FeatureCard
+              icon={<AlertTriangle size={22} />}
+              text={t.solution6}
+            />
+            <FeatureCard icon={<Brain size={22} />} text={t.solution7} />
+          </div>
+        </div>
+      </section>
 
       {/* HOW IT WORKS */}
       <section className="py-32 bg-gray-50">

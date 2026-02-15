@@ -3,3 +3,25 @@
 html, body, #root {
   height: 100%;
 }
+
+.demo-nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(10,10,10,.8);
+  backdrop-filter: blur(10px);
+  padding: 16px 40px;
+  z-index: 999;
+}
+
+.demo-nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.back-btn {
+  color: #308af0;
+  text-decoration: none;
+  font-weight: 500;
+}
